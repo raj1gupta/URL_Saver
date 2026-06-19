@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "URL Saver",
+  "version": "1.0",
+  "description": "Save current tab URLs",
+
+  "permissions": [
+    "tabs",
+    "storage"
+  ],
+
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
